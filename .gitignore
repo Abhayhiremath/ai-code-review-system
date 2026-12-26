@@ -1,0 +1,27 @@
+# Node / React
+node_modules/
+frontend/build/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+*.env
+
+# Trained ML weights (remove a line if you want to push a small file under 100 MB)
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+
+# Training logs & checkpoints
+backend/logs/
+checkpoint-*/
